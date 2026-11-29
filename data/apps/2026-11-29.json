@@ -1,10 +1,10 @@
 {
  "meta": {
   "source_url": "https://openrouter.ai/api/frontend/v1/rankings/apps",
-  "fetched_at": "2026-11-29T14:31:37.373Z",
+  "fetched_at": "2026-11-29T23:18:55.844Z",
   "window": "day",
   "extracted_via": "frontend-api",
-  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-29T14:31:37.373Z."
+  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-29T23:18:55.844Z."
  },
  "windows": {
   "day": [
@@ -277,8 +277,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 14243826539893,
-    "requests": 126188346,
+    "tokens": 15016764387654,
+    "requests": 132983812,
     "app_id": 3067167
    },
    {
@@ -290,8 +290,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 12542565658714,
-    "requests": 120339526,
+    "tokens": 13270275724860,
+    "requests": 126299178,
     "app_id": 2627404
    },
    {
@@ -304,8 +304,8 @@
      "cli-agent",
      "ide-extension"
     ],
-    "tokens": 8435293425423,
-    "requests": 78063415,
+    "tokens": 8920470541608,
+    "requests": 82387288,
     "app_id": 2262242
    },
    {
@@ -317,8 +317,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 6735769582840,
-    "requests": 78715910,
+    "tokens": 7018575652013,
+    "requests": 81668377,
     "app_id": 2853275
    },
    {
@@ -330,8 +330,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 3335920346447,
-    "requests": 41048984,
+    "tokens": 3459482663167,
+    "requests": 42837625,
     "app_id": 2668297
    },
    {
@@ -341,25 +341,12 @@
     "url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": null,
     "categories": [],
-    "tokens": 2678937404128,
-    "requests": 18342055,
+    "tokens": 2812396134676,
+    "requests": 19242570,
     "app_id": 4706207
    },
    {
     "rank": 10,
-    "name": "Portkey AI",
-    "slug": "portkey-ai",
-    "url": "https://portkey.ai/",
-    "description": "Control panel for AI apps",
-    "categories": [
-     "programming-app"
-    ],
-    "tokens": 2453709671025,
-    "requests": 95476873,
-    "app_id": 169295
-   },
-   {
-    "rank": 11,
     "name": "Strix",
     "slug": "strix",
     "url": "https://strix.ai/",
@@ -367,9 +354,22 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 2407357138404,
-    "requests": 26350314,
+    "tokens": 2508617201139,
+    "requests": 27291104,
     "app_id": 3003505
+   },
+   {
+    "rank": 11,
+    "name": "Portkey AI",
+    "slug": "portkey-ai",
+    "url": "https://portkey.ai/",
+    "description": "Control panel for AI apps",
+    "categories": [
+     "programming-app"
+    ],
+    "tokens": 2492691754737,
+    "requests": 99524829,
+    "app_id": 169295
    },
    {
     "rank": 12,
@@ -380,8 +380,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 2178779574746,
-    "requests": 22881855,
+    "tokens": 2273927283145,
+    "requests": 23755637,
     "app_id": 3682314
    },
    {
@@ -394,8 +394,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 1794473991209,
-    "requests": 19118648,
+    "tokens": 1884607633496,
+    "requests": 20034048,
     "app_id": 2725608
    },
    {
@@ -407,8 +407,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 1125918143440,
-    "requests": 10537219,
+    "tokens": 1184156734173,
+    "requests": 11003690,
     "app_id": 189563
    },
    {
@@ -420,8 +420,8 @@
     "categories": [
      "game"
     ],
-    "tokens": 872913484763,
-    "requests": 11396270,
+    "tokens": 927410049897,
+    "requests": 12118672,
     "app_id": 2699842
    },
    {
@@ -431,8 +431,8 @@
     "url": "https://www.gohighlevel.com/",
     "description": null,
     "categories": [],
-    "tokens": 530894166492,
-    "requests": 8523181,
+    "tokens": 557969730972,
+    "requests": 8937725,
     "app_id": 4580044
    },
    {
@@ -442,8 +442,8 @@
     "url": "https://freebuff.com/",
     "description": "Powerful coding models, funded by ads",
     "categories": [],
-    "tokens": 486107353951,
-    "requests": 6132602,
+    "tokens": 526192788528,
+    "requests": 6557296,
     "app_id": 4137556
    },
    {
@@ -457,12 +457,12 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 477157771531,
-    "requests": 4059811,
+    "tokens": 496980759795,
+    "requests": 4194054,
     "app_id": 4132065
    },
    {
-    "rank": 26,
+    "rank": 25,
     "name": "Nous Research API",
     "slug": "nous-research-api",
     "url": "https://api.nousresearch.com/",
@@ -470,8 +470,8 @@
     "categories": [
      "general-chat"
     ],
-    "tokens": 449203695587,
-    "requests": 8637322,
+    "tokens": 471944671384,
+    "requests": 9263501,
     "app_id": 2938662
    },
    {
@@ -483,8 +483,8 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 392392311392,
-    "requests": 5960861,
+    "tokens": 413490901172,
+    "requests": 6260651,
     "app_id": 2308106
    },
    {
@@ -494,8 +494,8 @@
     "url": "https://hackerai.co/",
     "description": "A penetration testing agent that helps you find, validate, and report vulnerabilities with AI.",
     "categories": [],
-    "tokens": 358790576939,
-    "requests": 3263532,
+    "tokens": 380044106999,
+    "requests": 3455281,
     "app_id": 171054
    },
    {
@@ -508,8 +508,8 @@
      "ide-extension",
      "programming-app"
     ],
-    "tokens": 338746081629,
-    "requests": 2496329,
+    "tokens": 356916152071,
+    "requests": 2630988,
     "app_id": 4749832
    },
    {
@@ -523,8 +523,8 @@
      "cli-agent",
      "cloud-agent"
     ],
-    "tokens": 327324338971,
-    "requests": 2142916,
+    "tokens": 345697401494,
+    "requests": 2261581,
     "app_id": 4780809
    }
   ],
@@ -539,8 +539,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 57197742587954,
-    "requests": 505080708,
+    "tokens": 57970678716127,
+    "requests": 511876156,
     "app_id": 3067167
    },
    {
@@ -552,8 +552,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 47067346397407,
-    "requests": 464434813,
+    "tokens": 47795053594011,
+    "requests": 470394441,
     "app_id": 2627404
    },
    {
@@ -566,8 +566,8 @@
      "cli-agent",
      "ide-extension"
     ],
-    "tokens": 29773745020173,
-    "requests": 279358131,
+    "tokens": 30258919947755,
+    "requests": 283681993,
     "app_id": 2262242
    },
    {
@@ -579,8 +579,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 21333103572683,
-    "requests": 230174318,
+    "tokens": 21615908312734,
+    "requests": 233126776,
     "app_id": 2853275
    },
    {
@@ -592,8 +592,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 13452363174482,
-    "requests": 202938169,
+    "tokens": 13575925196892,
+    "requests": 204726801,
     "app_id": 2668297
    },
    {
@@ -606,8 +606,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 12887596015150,
-    "requests": 102465767,
+    "tokens": 12977729075535,
+    "requests": 103381163,
     "app_id": 2725608
    },
    {
@@ -619,8 +619,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 10437262676125,
-    "requests": 103111846,
+    "tokens": 10538522738860,
+    "requests": 104052636,
     "app_id": 3003505
    },
    {
@@ -632,8 +632,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 10365676499653,
-    "requests": 102760006,
+    "tokens": 10460824161714,
+    "requests": 103633787,
     "app_id": 3682314
    },
    {
@@ -643,8 +643,8 @@
     "url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": null,
     "categories": [],
-    "tokens": 10049999566860,
-    "requests": 64052664,
+    "tokens": 10183458129393,
+    "requests": 64953177,
     "app_id": 4706207
    },
    {
@@ -656,8 +656,8 @@
     "categories": [
      "programming-app"
     ],
-    "tokens": 9150002385917,
-    "requests": 458953579,
+    "tokens": 9188984358916,
+    "requests": 463001529,
     "app_id": 169295
    },
    {
@@ -669,8 +669,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 4060506383377,
-    "requests": 40552819,
+    "tokens": 4118744951199,
+    "requests": 41019289,
     "app_id": 189563
    },
    {
@@ -680,12 +680,12 @@
     "url": "https://megpt.app/",
     "description": null,
     "categories": [],
-    "tokens": 3846020707513,
-    "requests": 105864475,
+    "tokens": 3849866348235,
+    "requests": 106174953,
     "app_id": 4913981
    },
    {
-    "rank": 18,
+    "rank": 17,
     "name": "ISEKAI ZERO",
     "slug": "isekai-zero",
     "url": "https://www.isekai.world/",
@@ -693,8 +693,8 @@
     "categories": [
      "game"
     ],
-    "tokens": 3116861274295,
-    "requests": 42548268,
+    "tokens": 3171357232457,
+    "requests": 43270666,
     "app_id": 2699842
    },
    {
@@ -704,8 +704,8 @@
     "url": "https://freebuff.com/",
     "description": "Powerful coding models, funded by ads",
     "categories": [],
-    "tokens": 2759762937430,
-    "requests": 27738928,
+    "tokens": 2799848311081,
+    "requests": 28163621,
     "app_id": 4137556
    },
    {
@@ -719,8 +719,8 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 2290164371512,
-    "requests": 28590748,
+    "tokens": 2309987359776,
+    "requests": 28724991,
     "app_id": 4132065
    },
    {
@@ -733,8 +733,8 @@
      "ide-extension",
      "cli-agent"
     ],
-    "tokens": 2144953334164,
-    "requests": 22427826,
+    "tokens": 2158076953332,
+    "requests": 22528109,
     "app_id": 190604
    },
    {
@@ -744,8 +744,8 @@
     "url": "https://www.gohighlevel.com/",
     "description": null,
     "categories": [],
-    "tokens": 2073259373273,
-    "requests": 34563436,
+    "tokens": 2100334565295,
+    "requests": 34977975,
     "app_id": 4580044
    },
    {
@@ -757,23 +757,12 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 1582137173873,
-    "requests": 25728205,
+    "tokens": 1603235622682,
+    "requests": 26027993,
     "app_id": 2308106
    },
    {
     "rank": 28,
-    "name": "LangChain",
-    "slug": "langchain",
-    "url": "https://docs.langchain.com/",
-    "description": "",
-    "categories": [],
-    "tokens": 1557291488773,
-    "requests": 45562169,
-    "app_id": 2524738
-   },
-   {
-    "rank": 29,
     "name": "CodeGPT",
     "slug": "codegpt",
     "url": "https://codegpt.co/",
@@ -783,9 +772,20 @@
      "cli-agent",
      "cloud-agent"
     ],
-    "tokens": 1552317594663,
-    "requests": 9196985,
+    "tokens": 1570690657186,
+    "requests": 9315650,
     "app_id": 4780809
+   },
+   {
+    "rank": 29,
+    "name": "LangChain",
+    "slug": "langchain",
+    "url": "https://docs.langchain.com/",
+    "description": "",
+    "categories": [],
+    "tokens": 1565894781596,
+    "requests": 46027163,
+    "app_id": 2524738
    }
   ]
  }
