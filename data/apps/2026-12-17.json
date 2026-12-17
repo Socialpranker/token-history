@@ -1,26 +1,13 @@
 {
  "meta": {
   "source_url": "https://openrouter.ai/api/frontend/v1/rankings/apps",
-  "fetched_at": "2026-12-17T11:54:04.163Z",
+  "fetched_at": "2026-12-17T21:29:00.132Z",
   "window": "day",
   "extracted_via": "frontend-api",
-  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-17T11:54:04.163Z."
+  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-17T21:29:00.132Z."
  },
  "windows": {
   "day": [
-   {
-    "rank": 3,
-    "name": "Claude Code",
-    "slug": "claude-code-1wm0",
-    "url": "https://claude.ai/code",
-    "description": "Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and iterates on failures, all from natural language prompts.",
-    "categories": [
-     "cli-agent"
-    ],
-    "tokens": 2227549916916,
-    "requests": 15313181,
-    "app_id": 2627404
-   },
    {
     "rank": 5,
     "name": "Hermes Agent",
@@ -31,12 +18,25 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 2189665057471,
-    "requests": 19379441,
+    "tokens": 2224153244863,
+    "requests": 19627982,
     "app_id": 3067167
    },
    {
     "rank": 4,
+    "name": "Claude Code",
+    "slug": "claude-code-1wm0",
+    "url": "https://claude.ai/code",
+    "description": "Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and iterates on failures, all from natural language prompts.",
+    "categories": [
+     "cli-agent"
+    ],
+    "tokens": 2044289178139,
+    "requests": 14652386,
+    "app_id": 2627404
+   },
+   {
+    "rank": 3,
     "name": "pi",
     "slug": "pi",
     "url": "https://pi.dev/",
@@ -44,12 +44,26 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 1965740580637,
-    "requests": 16303663,
+    "tokens": 1961551253450,
+    "requests": 16047163,
     "app_id": 2853275
    },
    {
     "rank": 6,
+    "name": "Kilo Code",
+    "slug": "kilo-code",
+    "url": "https://kilocode.ai/",
+    "description": "Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic workflows.",
+    "categories": [
+     "cli-agent",
+     "ide-extension"
+    ],
+    "tokens": 1148494232408,
+    "requests": 11604564,
+    "app_id": 2262242
+   },
+   {
+    "rank": 7,
     "name": "Strix",
     "slug": "strix",
     "url": "https://strix.ai/",
@@ -59,23 +73,9 @@
      "security",
      "agent-framework"
     ],
-    "tokens": 1225632215651,
-    "requests": 9336677,
+    "tokens": 806377142078,
+    "requests": 7723556,
     "app_id": 3003505
-   },
-   {
-    "rank": 7,
-    "name": "Kilo Code",
-    "slug": "kilo-code",
-    "url": "https://kilocode.ai/",
-    "description": "Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic workflows.",
-    "categories": [
-     "cli-agent",
-     "ide-extension"
-    ],
-    "tokens": 1119354289112,
-    "requests": 11333979,
-    "app_id": 2262242
    },
    {
     "rank": 8,
@@ -86,8 +86,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 1035004924097,
-    "requests": 7388010,
+    "tokens": 761233647846,
+    "requests": 6683763,
     "app_id": 2668297
    },
    {
@@ -99,8 +99,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 561258835376,
-    "requests": 2704665,
+    "tokens": 541493818407,
+    "requests": 3149335,
     "app_id": 4706207
    },
    {
@@ -112,8 +112,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 464485683539,
-    "requests": 4657746,
+    "tokens": 430722061845,
+    "requests": 4007158,
     "app_id": 3682314
    },
    {
@@ -126,25 +126,12 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 261893585682,
-    "requests": 2754682,
+    "tokens": 273312089202,
+    "requests": 2832772,
     "app_id": 2725608
    },
    {
     "rank": 14,
-    "name": "Portkey AI",
-    "slug": "portkey-ai",
-    "url": "https://portkey.ai/",
-    "description": "Control panel for AI apps",
-    "categories": [
-     "programming-app"
-    ],
-    "tokens": 210866781911,
-    "requests": 20860097,
-    "app_id": 169295
-   },
-   {
-    "rank": 15,
     "name": "OpenHands",
     "slug": "openhands",
     "url": "https://docs.all-hands.dev/",
@@ -152,9 +139,22 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 193324260597,
-    "requests": 1605031,
+    "tokens": 195667811928,
+    "requests": 1524320,
     "app_id": 189563
+   },
+   {
+    "rank": 15,
+    "name": "Portkey AI",
+    "slug": "portkey-ai",
+    "url": "https://portkey.ai/",
+    "description": "Control panel for AI apps",
+    "categories": [
+     "programming-app"
+    ],
+    "tokens": 172983752643,
+    "requests": 15526601,
+    "app_id": 169295
    },
    {
     "rank": 16,
@@ -163,20 +163,20 @@
     "url": "https://www.gohighlevel.com/",
     "description": null,
     "categories": [],
-    "tokens": 165073988194,
-    "requests": 2140752,
+    "tokens": 163444420686,
+    "requests": 2116660,
     "app_id": 4580044
    },
    {
     "rank": 18,
-    "name": "Celestix",
-    "slug": "celestix",
-    "url": "https://celestix.ai/",
+    "name": "Toloka MLHub Reasoning Test",
+    "slug": "toloka-mlhub-reasoning-test",
+    "url": "https://toloka.ai/",
     "description": null,
     "categories": [],
-    "tokens": 143970933118,
-    "requests": 29204430,
-    "app_id": 5634293
+    "tokens": 140768894271,
+    "requests": 1402277,
+    "app_id": 2434899
    },
    {
     "rank": 19,
@@ -187,34 +187,23 @@
     "categories": [
      "game"
     ],
-    "tokens": 139794175554,
-    "requests": 1729025,
+    "tokens": 137512399368,
+    "requests": 1701798,
     "app_id": 2699842
    },
    {
     "rank": 21,
-    "name": "Toloka MLHub Reasoning Test",
-    "slug": "toloka-mlhub-reasoning-test",
-    "url": "https://toloka.ai/",
-    "description": null,
-    "categories": [],
-    "tokens": 107774465021,
-    "requests": 1001819,
-    "app_id": 2434899
-   },
-   {
-    "rank": 23,
     "name": "Orbio",
     "slug": "orbio",
     "url": "https://orbio.so/",
     "description": null,
     "categories": [],
-    "tokens": 105657610762,
-    "requests": 277617,
+    "tokens": 105608813099,
+    "requests": 288354,
     "app_id": 4927060
    },
    {
-    "rank": 25,
+    "rank": 24,
     "name": "Nous Research API",
     "slug": "nous-research-api",
     "url": "https://api.nousresearch.com/",
@@ -222,12 +211,12 @@
     "categories": [
      "general-chat"
     ],
-    "tokens": 88274066246,
-    "requests": 1134729,
+    "tokens": 85700431162,
+    "requests": 1188164,
     "app_id": 2938662
    },
    {
-    "rank": 26,
+    "rank": 25,
     "name": "LangChain",
     "slug": "langchain",
     "url": "https://docs.langchain.com/",
@@ -235,12 +224,12 @@
     "categories": [
      "agent-framework"
     ],
-    "tokens": 88264138075,
-    "requests": 2467183,
+    "tokens": 80622403755,
+    "requests": 2430222,
     "app_id": 2524738
    },
    {
-    "rank": 27,
+    "rank": 26,
     "name": "Hello Minds, powered by Ethoswarm",
     "slug": "hello-minds-powered-by-ethoswarm",
     "url": "https://www.hellominds.ai/",
@@ -250,12 +239,12 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 81526909131,
-    "requests": 536487,
+    "tokens": 80554700534,
+    "requests": 527569,
     "app_id": 4132065
    },
    {
-    "rank": 28,
+    "rank": 27,
     "name": "Descript",
     "slug": "descript",
     "url": "https://descript.com/",
@@ -263,9 +252,20 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 76970432610,
-    "requests": 1125919,
+    "tokens": 76026003222,
+    "requests": 1109117,
     "app_id": 2308106
+   },
+   {
+    "rank": 28,
+    "name": "Celestix",
+    "slug": "celestix",
+    "url": "https://celestix.ai/",
+    "description": null,
+    "categories": [],
+    "tokens": 62289200910,
+    "requests": 10895097,
+    "app_id": 5634293
    }
   ],
   "week": [
@@ -278,8 +278,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 20523664488734,
-    "requests": 158798677,
+    "tokens": 21339618159866,
+    "requests": 164796459,
     "app_id": 2627404
    },
    {
@@ -292,8 +292,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 14394427581923,
-    "requests": 130830365,
+    "tokens": 15335257546992,
+    "requests": 139006164,
     "app_id": 3067167
    },
    {
@@ -305,8 +305,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 12114187678324,
-    "requests": 122982357,
+    "tokens": 12889171540661,
+    "requests": 128957859,
     "app_id": 2853275
    },
    {
@@ -319,8 +319,8 @@
      "cli-agent",
      "ide-extension"
     ],
-    "tokens": 7525104423541,
-    "requests": 74544497,
+    "tokens": 8020993196124,
+    "requests": 79549751,
     "app_id": 2262242
    },
    {
@@ -332,8 +332,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 5426357831270,
-    "requests": 50024149,
+    "tokens": 5597502675516,
+    "requests": 52511794,
     "app_id": 2668297
    },
    {
@@ -347,8 +347,8 @@
      "security",
      "agent-framework"
     ],
-    "tokens": 5067651704202,
-    "requests": 47757318,
+    "tokens": 5400485612402,
+    "requests": 51439433,
     "app_id": 3003505
    },
    {
@@ -360,8 +360,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 3398431050897,
-    "requests": 19441045,
+    "tokens": 3656227367768,
+    "requests": 21189845,
     "app_id": 4706207
    },
    {
@@ -373,8 +373,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 3298016581434,
-    "requests": 31328055,
+    "tokens": 3469943442443,
+    "requests": 32906916,
     "app_id": 3682314
    },
    {
@@ -386,8 +386,8 @@
     "categories": [
      "programming-app"
     ],
-    "tokens": 2128847721555,
-    "requests": 279863644,
+    "tokens": 2182723123073,
+    "requests": 285682303,
     "app_id": 169295
    },
    {
@@ -400,8 +400,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 1912600640152,
-    "requests": 20352917,
+    "tokens": 2032099145514,
+    "requests": 21551326,
     "app_id": 2725608
    },
    {
@@ -413,8 +413,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 1308396308441,
-    "requests": 11593828,
+    "tokens": 1381621320622,
+    "requests": 12155392,
     "app_id": 189563
    },
    {
@@ -426,12 +426,23 @@
     "categories": [
      "game"
     ],
-    "tokens": 1029696883843,
-    "requests": 12695799,
+    "tokens": 1081428736711,
+    "requests": 13328053,
     "app_id": 2699842
    },
    {
-    "rank": 18,
+    "rank": 19,
+    "name": "HighLevel",
+    "slug": "highlevel",
+    "url": "https://www.gohighlevel.com/",
+    "description": null,
+    "categories": [],
+    "tokens": 933299512340,
+    "requests": 12612105,
+    "app_id": 4580044
+   },
+   {
+    "rank": 20,
     "name": "goose",
     "slug": "goose",
     "url": "https://goose-docs.ai/",
@@ -441,20 +452,9 @@
      "cli-agent",
      "programming-app"
     ],
-    "tokens": 921397883568,
-    "requests": 27473505,
+    "tokens": 931158068100,
+    "requests": 27602676,
     "app_id": 3248223
-   },
-   {
-    "rank": 21,
-    "name": "HighLevel",
-    "slug": "highlevel",
-    "url": "https://www.gohighlevel.com/",
-    "description": null,
-    "categories": [],
-    "tokens": 860224956001,
-    "requests": 11668071,
-    "app_id": 4580044
    },
    {
     "rank": 22,
@@ -463,8 +463,8 @@
     "url": "https://toloka.ai/",
     "description": null,
     "categories": [],
-    "tokens": 661718971034,
-    "requests": 6757594,
+    "tokens": 761504629658,
+    "requests": 7752326,
     "app_id": 2434899
    },
    {
@@ -478,8 +478,8 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 615402889285,
-    "requests": 3444345,
+    "tokens": 645369453672,
+    "requests": 3623461,
     "app_id": 4132065
    },
    {
@@ -491,12 +491,23 @@
     "categories": [
      "agent-framework"
     ],
-    "tokens": 548906449539,
-    "requests": 15484408,
+    "tokens": 578671879579,
+    "requests": 16488258,
     "app_id": 2524738
    },
    {
     "rank": 26,
+    "name": "Orbio",
+    "slug": "orbio",
+    "url": "https://orbio.so/",
+    "description": null,
+    "categories": [],
+    "tokens": 570678309288,
+    "requests": 1835661,
+    "app_id": 4927060
+   },
+   {
+    "rank": 27,
     "name": "Project Babel Pillar C Differential Forge",
     "slug": "project-babel-pillar-c-differential-forge",
     "url": "https://github.com/gke0op/babel",
@@ -507,17 +518,6 @@
     "app_id": 5610566
    },
    {
-    "rank": 27,
-    "name": "Orbio",
-    "slug": "orbio",
-    "url": "https://orbio.so/",
-    "description": null,
-    "categories": [],
-    "tokens": 529435473361,
-    "requests": 1723234,
-    "app_id": 4927060
-   },
-   {
     "rank": 28,
     "name": "Descript",
     "slug": "descript",
@@ -526,8 +526,8 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 454416957958,
-    "requests": 6932588,
+    "tokens": 490320302546,
+    "requests": 7465941,
     "app_id": 2308106
    }
   ],
@@ -541,8 +541,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 65017630847059,
-    "requests": 558567149,
+    "tokens": 65833584518191,
+    "requests": 564564931,
     "app_id": 2627404
    },
    {
@@ -555,8 +555,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 56946960473618,
-    "requests": 511572550,
+    "tokens": 57887790438687,
+    "requests": 519748349,
     "app_id": 3067167
    },
    {
@@ -568,8 +568,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 35271567134361,
-    "requests": 386779412,
+    "tokens": 36046550996698,
+    "requests": 392754914,
     "app_id": 2853275
    },
    {
@@ -582,8 +582,8 @@
      "cli-agent",
      "ide-extension"
     ],
-    "tokens": 33318349370321,
-    "requests": 316401102,
+    "tokens": 33814238142904,
+    "requests": 321406356,
     "app_id": 2262242
    },
    {
@@ -595,8 +595,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 15388861658256,
-    "requests": 178974529,
+    "tokens": 15560006502502,
+    "requests": 181462174,
     "app_id": 2668297
    },
    {
@@ -610,8 +610,8 @@
      "security",
      "agent-framework"
     ],
-    "tokens": 14498351949602,
-    "requests": 146378330,
+    "tokens": 14831185857802,
+    "requests": 150060445,
     "app_id": 3003505
    },
    {
@@ -623,8 +623,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 11441016845323,
-    "requests": 73343222,
+    "tokens": 11698813162194,
+    "requests": 75092022,
     "app_id": 4706207
    },
    {
@@ -636,8 +636,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 10864014568219,
-    "requests": 108365978,
+    "tokens": 11035941429228,
+    "requests": 109944839,
     "app_id": 3682314
    },
    {
@@ -649,8 +649,8 @@
     "categories": [
      "programming-app"
     ],
-    "tokens": 8186921926834,
-    "requests": 583457299,
+    "tokens": 8240797328352,
+    "requests": 589275958,
     "app_id": 169295
    },
    {
@@ -663,8 +663,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 7565399979928,
-    "requests": 80380157,
+    "tokens": 7684898485290,
+    "requests": 81578566,
     "app_id": 2725608
    },
    {
@@ -676,8 +676,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 5018992773712,
-    "requests": 47971192,
+    "tokens": 5092217785893,
+    "requests": 48532756,
     "app_id": 189563
    },
    {
@@ -689,8 +689,8 @@
     "categories": [
      "game"
     ],
-    "tokens": 3788447027052,
-    "requests": 48331270,
+    "tokens": 3840178879920,
+    "requests": 48963524,
     "app_id": 2699842
    },
    {
@@ -700,8 +700,8 @@
     "url": "https://www.gohighlevel.com/",
     "description": null,
     "categories": [],
-    "tokens": 2613923532849,
-    "requests": 39788112,
+    "tokens": 2686998089188,
+    "requests": 40732146,
     "app_id": 4580044
    },
    {
@@ -715,8 +715,8 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 2253151324792,
-    "requests": 16941129,
+    "tokens": 2283117889179,
+    "requests": 17120245,
     "app_id": 4132065
    },
    {
@@ -728,8 +728,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 1995138682542,
-    "requests": 26988231,
+    "tokens": 2026285896875,
+    "requests": 27374538,
     "app_id": 4137556
    },
    {
@@ -741,8 +741,8 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 1804835980502,
-    "requests": 27626428,
+    "tokens": 1840739325090,
+    "requests": 28159781,
     "app_id": 2308106
    },
    {
@@ -754,12 +754,12 @@
     "categories": [
      "general-chat"
     ],
-    "tokens": 1627861750563,
-    "requests": 29842711,
+    "tokens": 1660030627420,
+    "requests": 30353302,
     "app_id": 2938662
    },
    {
-    "rank": 28,
+    "rank": 27,
     "name": "LangChain",
     "slug": "langchain",
     "url": "https://docs.langchain.com/",
@@ -767,8 +767,8 @@
     "categories": [
      "agent-framework"
     ],
-    "tokens": 1602906012829,
-    "requests": 54294009,
+    "tokens": 1632671442869,
+    "requests": 55297859,
     "app_id": 2524738
    },
    {
@@ -780,8 +780,8 @@
     "categories": [
      "security"
     ],
-    "tokens": 1521063893318,
-    "requests": 14135355,
+    "tokens": 1551821141728,
+    "requests": 14387845,
     "app_id": 171054
    },
    {
@@ -795,8 +795,8 @@
      "cli-agent",
      "programming-app"
     ],
-    "tokens": 1466576540726,
-    "requests": 36787222,
+    "tokens": 1476336725258,
+    "requests": 36916393,
     "app_id": 3248223
    }
   ]
