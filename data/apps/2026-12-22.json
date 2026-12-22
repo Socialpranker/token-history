@@ -1,10 +1,10 @@
 {
  "meta": {
   "source_url": "https://openrouter.ai/api/frontend/v1/rankings/apps",
-  "fetched_at": "2026-12-22T12:57:08.087Z",
+  "fetched_at": "2026-12-22T22:25:33.236Z",
   "window": "day",
   "extracted_via": "frontend-api",
-  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-22T12:57:08.087Z."
+  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-22T22:25:33.236Z."
  },
  "windows": {
   "day": [
@@ -18,22 +18,9 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 2269137389894,
-    "requests": 19597590,
+    "tokens": 2263771536682,
+    "requests": 19633555,
     "app_id": 3067167
-   },
-   {
-    "rank": 4,
-    "name": "Claude Code",
-    "slug": "claude-code-1wm0",
-    "url": "https://claude.ai/code",
-    "description": "Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and iterates on failures, all from natural language prompts.",
-    "categories": [
-     "cli-agent"
-    ],
-    "tokens": 2135757333551,
-    "requests": 14622220,
-    "app_id": 2627404
    },
    {
     "rank": 3,
@@ -44,9 +31,22 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 2103050464365,
-    "requests": 17847039,
+    "tokens": 2031351648232,
+    "requests": 18244132,
     "app_id": 2853275
+   },
+   {
+    "rank": 4,
+    "name": "Claude Code",
+    "slug": "claude-code-1wm0",
+    "url": "https://claude.ai/code",
+    "description": "Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and iterates on failures, all from natural language prompts.",
+    "categories": [
+     "cli-agent"
+    ],
+    "tokens": 1974813618351,
+    "requests": 13780746,
+    "app_id": 2627404
    },
    {
     "rank": 6,
@@ -58,12 +58,25 @@
      "cli-agent",
      "ide-extension"
     ],
-    "tokens": 941887397579,
-    "requests": 10372545,
+    "tokens": 1011280052045,
+    "requests": 11604318,
     "app_id": 2262242
    },
    {
-    "rank": 8,
+    "rank": 7,
+    "name": "Codex",
+    "slug": "codex",
+    "url": "https://openai.com/codex/",
+    "description": "A coding agent that helps you build and ship with AI",
+    "categories": [
+     "cli-agent"
+    ],
+    "tokens": 753338110865,
+    "requests": 11422231,
+    "app_id": 2668297
+   },
+   {
+    "rank": 9,
     "name": "Strix",
     "slug": "strix",
     "url": "https://strix.ai/",
@@ -73,22 +86,9 @@
      "security",
      "agent-framework"
     ],
-    "tokens": 664690413400,
-    "requests": 5673232,
+    "tokens": 611368526744,
+    "requests": 5224351,
     "app_id": 3003505
-   },
-   {
-    "rank": 9,
-    "name": "Codex",
-    "slug": "codex",
-    "url": "https://openai.com/codex/",
-    "description": "A coding agent that helps you build and ship with AI",
-    "categories": [
-     "cli-agent"
-    ],
-    "tokens": 520102051564,
-    "requests": 8792607,
-    "app_id": 2668297
    },
    {
     "rank": 10,
@@ -99,8 +99,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 446333103832,
-    "requests": 2365549,
+    "tokens": 472749562297,
+    "requests": 2656643,
     "app_id": 4706207
    },
    {
@@ -112,12 +112,12 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 350710416755,
-    "requests": 3258313,
+    "tokens": 361815858643,
+    "requests": 3360835,
     "app_id": 3682314
    },
    {
-    "rank": 12,
+    "rank": 13,
     "name": "OpenClaw",
     "slug": "openclaw",
     "url": "https://openclaw.ai/",
@@ -126,8 +126,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 253352540535,
-    "requests": 2623684,
+    "tokens": 254024476704,
+    "requests": 2639066,
     "app_id": 2725608
    },
    {
@@ -139,34 +139,12 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 244994538930,
-    "requests": 1932893,
+    "tokens": 227063020500,
+    "requests": 2040512,
     "app_id": 189563
    },
    {
     "rank": 15,
-    "name": "Bellwork K12 Extraction Live FP8",
-    "slug": "bellwork-k12-extraction-live-fp8",
-    "url": "https://bellwork.com/",
-    "description": null,
-    "categories": [],
-    "tokens": 175384488577,
-    "requests": 34019764,
-    "app_id": 5861072
-   },
-   {
-    "rank": 16,
-    "name": "HighLevel Email AI",
-    "slug": "highlevel-email-ai",
-    "url": "https://www.gohighlevel.com/",
-    "description": null,
-    "categories": [],
-    "tokens": 161588212234,
-    "requests": 2012479,
-    "app_id": 4580044
-   },
-   {
-    "rank": 17,
     "name": "Portkey AI",
     "slug": "portkey-ai",
     "url": "https://portkey.ai/",
@@ -174,12 +152,34 @@
     "categories": [
      "programming-app"
     ],
-    "tokens": 157095167869,
-    "requests": 17036406,
+    "tokens": 198453569919,
+    "requests": 19361324,
     "app_id": 169295
    },
    {
+    "rank": 16,
+    "name": "HighLevel",
+    "slug": "highlevel",
+    "url": "https://www.gohighlevel.com/",
+    "description": null,
+    "categories": [],
+    "tokens": 162549850007,
+    "requests": 2029429,
+    "app_id": 4580044
+   },
+   {
     "rank": 18,
+    "name": "BioResearchBot",
+    "slug": "bioresearchbot",
+    "url": "https://lgresearch.ai/",
+    "description": null,
+    "categories": [],
+    "tokens": 141742906057,
+    "requests": 4493257,
+    "app_id": 2443385
+   },
+   {
+    "rank": 19,
     "name": "ISEKAI ZERO",
     "slug": "isekai-zero",
     "url": "https://www.isekai.world/",
@@ -187,25 +187,12 @@
     "categories": [
      "game"
     ],
-    "tokens": 140049611415,
-    "requests": 1787192,
+    "tokens": 137808401977,
+    "requests": 1740873,
     "app_id": 2699842
    },
    {
-    "rank": 22,
-    "name": "HackerAI",
-    "slug": "hackerai",
-    "url": "https://hackerai.co/",
-    "description": "A penetration testing agent that helps you find, validate, and report vulnerabilities with AI.",
-    "categories": [
-     "security"
-    ],
-    "tokens": 100053726971,
-    "requests": 725587,
-    "app_id": 171054
-   },
-   {
-    "rank": 23,
+    "rank": 20,
     "name": "Nous Research API",
     "slug": "nous-research-api",
     "url": "https://api.nousresearch.com/",
@@ -213,9 +200,22 @@
     "categories": [
      "general-chat"
     ],
-    "tokens": 98948258110,
-    "requests": 1567656,
+    "tokens": 118143394949,
+    "requests": 1718879,
     "app_id": 2938662
+   },
+   {
+    "rank": 21,
+    "name": "HackerAI",
+    "slug": "hackerai",
+    "url": "https://hackerai.co/",
+    "description": "A penetration testing agent that helps you find, validate, and report vulnerabilities with AI.",
+    "categories": [
+     "security"
+    ],
+    "tokens": 102150111364,
+    "requests": 749724,
+    "app_id": 171054
    },
    {
     "rank": 24,
@@ -226,8 +226,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 78290316755,
-    "requests": 985642,
+    "tokens": 76323189838,
+    "requests": 972312,
     "app_id": 4137556
    },
    {
@@ -241,8 +241,8 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 75838966777,
-    "requests": 441771,
+    "tokens": 74235431061,
+    "requests": 421704,
     "app_id": 4132065
    },
    {
@@ -254,23 +254,20 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 66933746955,
-    "requests": 948231,
+    "tokens": 64600583669,
+    "requests": 916951,
     "app_id": 2308106
    },
    {
-    "rank": 28,
-    "name": "Cursor",
-    "slug": "cursor",
-    "url": "https://cursor.com/",
+    "rank": 29,
+    "name": "Sekai Agent",
+    "slug": "sekai-agent",
+    "url": "https://local.sekai_agent/",
     "description": null,
-    "categories": [
-     "programming-app",
-     "cli-agent"
-    ],
-    "tokens": 52483601257,
-    "requests": 307256,
-    "app_id": 2237546
+    "categories": [],
+    "tokens": 52503187809,
+    "requests": 17351507,
+    "app_id": 3660852
    }
   ],
   "week": [
@@ -284,8 +281,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 15962158097152,
-    "requests": 139633154,
+    "tokens": 16946118127015,
+    "requests": 148050493,
     "app_id": 3067167
    },
    {
@@ -297,8 +294,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 15703086363527,
-    "requests": 111356925,
+    "tokens": 16481327516369,
+    "requests": 116754237,
     "app_id": 2627404
    },
    {
@@ -310,8 +307,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 15040637765384,
-    "requests": 125262435,
+    "tokens": 15874674228913,
+    "requests": 132291757,
     "app_id": 2853275
    },
    {
@@ -324,8 +321,8 @@
      "cli-agent",
      "ide-extension"
     ],
-    "tokens": 8276012901002,
-    "requests": 85850581,
+    "tokens": 8723525834758,
+    "requests": 91090462,
     "app_id": 2262242
    },
    {
@@ -339,8 +336,8 @@
      "security",
      "agent-framework"
     ],
-    "tokens": 5345126210749,
-    "requests": 48392587,
+    "tokens": 5609550312873,
+    "requests": 50647672,
     "app_id": 3003505
    },
    {
@@ -352,8 +349,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 4432127334094,
-    "requests": 51349486,
+    "tokens": 4672778634473,
+    "requests": 55470494,
     "app_id": 2668297
    },
    {
@@ -365,8 +362,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 3718922747716,
-    "requests": 20928876,
+    "tokens": 3929640710600,
+    "requests": 22193237,
     "app_id": 4706207
    },
    {
@@ -378,8 +375,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 3057274442518,
-    "requests": 27893537,
+    "tokens": 3210113090656,
+    "requests": 29347216,
     "app_id": 3682314
    },
    {
@@ -392,8 +389,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 1893005413215,
-    "requests": 19716670,
+    "tokens": 2000226136359,
+    "requests": 20812661,
     "app_id": 2725608
    },
    {
@@ -405,8 +402,8 @@
     "categories": [
      "programming-app"
     ],
-    "tokens": 1839740329694,
-    "requests": 280137654,
+    "tokens": 1901062127345,
+    "requests": 286285750,
     "app_id": 169295
    },
    {
@@ -418,8 +415,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 1503599446350,
-    "requests": 11939552,
+    "tokens": 1586172436717,
+    "requests": 12806565,
     "app_id": 189563
    },
    {
@@ -429,8 +426,8 @@
     "url": "https://www.gohighlevel.com/",
     "description": null,
     "categories": [],
-    "tokens": 1071365679529,
-    "requests": 13623443,
+    "tokens": 1143177814408,
+    "requests": 14530207,
     "app_id": 4580044
    },
    {
@@ -442,8 +439,8 @@
     "categories": [
      "game"
     ],
-    "tokens": 1029422450799,
-    "requests": 12917082,
+    "tokens": 1082370752085,
+    "requests": 13571124,
     "app_id": 2699842
    },
    {
@@ -455,8 +452,8 @@
     "categories": [
      "general-chat"
     ],
-    "tokens": 653327355991,
-    "requests": 9300218,
+    "tokens": 728295521115,
+    "requests": 10132095,
     "app_id": 2938662
    },
    {
@@ -470,8 +467,8 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 605582324836,
-    "requests": 3601694,
+    "tokens": 634547233000,
+    "requests": 3757636,
     "app_id": 4132065
    },
    {
@@ -483,8 +480,8 @@
     "categories": [
      "security"
     ],
-    "tokens": 585724355742,
-    "requests": 4585970,
+    "tokens": 630761972996,
+    "requests": 4917829,
     "app_id": 171054
    },
    {
@@ -496,8 +493,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 502836433183,
-    "requests": 6778870,
+    "tokens": 540256664947,
+    "requests": 7213951,
     "app_id": 4137556
    },
    {
@@ -509,8 +506,8 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 485888093848,
-    "requests": 6739189,
+    "tokens": 515809223829,
+    "requests": 7177034,
     "app_id": 2308106
    },
    {
@@ -522,8 +519,8 @@
     "categories": [
      "agent-framework"
     ],
-    "tokens": 431552222006,
-    "requests": 14756589,
+    "tokens": 452232931995,
+    "requests": 15615104,
     "app_id": 2524738
    },
    {
@@ -533,8 +530,8 @@
     "url": "https://orbio.so/",
     "description": null,
     "categories": [],
-    "tokens": 406208117144,
-    "requests": 1559664,
+    "tokens": 423569434330,
+    "requests": 1643252,
     "app_id": 4927060
    }
   ],
@@ -548,8 +545,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 66216658941690,
-    "requests": 541541257,
+    "tokens": 66994897284192,
+    "requests": 546938548,
     "app_id": 2627404
    },
    {
@@ -562,8 +559,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 57156422853373,
-    "requests": 516453977,
+    "tokens": 58140373756526,
+    "requests": 524871235,
     "app_id": 3067167
    },
    {
@@ -575,8 +572,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 41013368266098,
-    "requests": 419545226,
+    "tokens": 41847400069663,
+    "requests": 426574494,
     "app_id": 2853275
    },
    {
@@ -589,8 +586,8 @@
      "cli-agent",
      "ide-extension"
     ],
-    "tokens": 32291493070893,
-    "requests": 314836757,
+    "tokens": 32739002700952,
+    "requests": 320076595,
     "app_id": 2262242
    },
    {
@@ -602,8 +599,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 15316906851703,
-    "requests": 183279508,
+    "tokens": 15692911239328,
+    "requests": 188330497,
     "app_id": 2668297
    },
    {
@@ -617,8 +614,8 @@
      "security",
      "agent-framework"
     ],
-    "tokens": 14508862551530,
-    "requests": 146757726,
+    "tokens": 14773285076872,
+    "requests": 149012793,
     "app_id": 3003505
    },
    {
@@ -630,8 +627,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 12240295397162,
-    "requests": 77952228,
+    "tokens": 12451012830836,
+    "requests": 79216583,
     "app_id": 4706207
    },
    {
@@ -643,8 +640,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 11094109087582,
-    "requests": 108102556,
+    "tokens": 11246947382522,
+    "requests": 109556225,
     "app_id": 3682314
    },
    {
@@ -657,8 +654,8 @@
      "personal-agent",
      "cli-agent"
     ],
-    "tokens": 7530512247166,
-    "requests": 79716086,
+    "tokens": 7637732533097,
+    "requests": 80812073,
     "app_id": 2725608
    },
    {
@@ -670,8 +667,8 @@
     "categories": [
      "programming-app"
     ],
-    "tokens": 6546757074891,
-    "requests": 589580377,
+    "tokens": 6608078317870,
+    "requests": 595728421,
     "app_id": 169295
    },
    {
@@ -683,8 +680,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 5244783546237,
-    "requests": 48222125,
+    "tokens": 5327356108851,
+    "requests": 49089136,
     "app_id": 189563
    },
    {
@@ -696,19 +693,19 @@
     "categories": [
      "game"
     ],
-    "tokens": 3901713096939,
-    "requests": 49489222,
+    "tokens": 3954661393039,
+    "requests": 50143263,
     "app_id": 2699842
    },
    {
-    "rank": 21,
+    "rank": 20,
     "name": "HighLevel",
     "slug": "highlevel",
     "url": "https://www.gohighlevel.com/",
     "description": null,
     "categories": [],
-    "tokens": 2924066302258,
-    "requests": 42087005,
+    "tokens": 2995878437137,
+    "requests": 42993769,
     "app_id": 4580044
    },
    {
@@ -722,8 +719,8 @@
      "personal-agent",
      "creative-writing"
     ],
-    "tokens": 2249802088521,
-    "requests": 14040948,
+    "tokens": 2278766996685,
+    "requests": 14196890,
     "app_id": 4132065
    },
    {
@@ -735,8 +732,8 @@
     "categories": [
      "cli-agent"
     ],
-    "tokens": 2044863936651,
-    "requests": 27875617,
+    "tokens": 2082283642460,
+    "requests": 28310694,
     "app_id": 4137556
    },
    {
@@ -748,25 +745,12 @@
     "categories": [
      "video-gen"
     ],
-    "tokens": 1807525222545,
-    "requests": 26927569,
+    "tokens": 1837446325651,
+    "requests": 27365412,
     "app_id": 2308106
    },
    {
     "rank": 25,
-    "name": "HackerAI",
-    "slug": "hackerai",
-    "url": "https://hackerai.co/",
-    "description": "A penetration testing agent that helps you find, validate, and report vulnerabilities with AI.",
-    "categories": [
-     "security"
-    ],
-    "tokens": 1710887019443,
-    "requests": 15033550,
-    "app_id": 171054
-   },
-   {
-    "rank": 26,
     "name": "Nous Research API",
     "slug": "nous-research-api",
     "url": "https://api.nousresearch.com/",
@@ -774,9 +758,22 @@
     "categories": [
      "general-chat"
     ],
-    "tokens": 1693899738046,
-    "requests": 30221624,
+    "tokens": 1768867037245,
+    "requests": 31053485,
     "app_id": 2938662
+   },
+   {
+    "rank": 26,
+    "name": "HackerAI",
+    "slug": "hackerai",
+    "url": "https://hackerai.co/",
+    "description": "A penetration testing agent that helps you find, validate, and report vulnerabilities with AI.",
+    "categories": [
+     "security"
+    ],
+    "tokens": 1755924636697,
+    "requests": 15365409,
+    "app_id": 171054
    },
    {
     "rank": 27,
@@ -787,8 +784,8 @@
     "categories": [
      "agent-framework"
     ],
-    "tokens": 1606576665480,
-    "requests": 55358041,
+    "tokens": 1627257375469,
+    "requests": 56216556,
     "app_id": 2524738
    },
    {
@@ -798,8 +795,8 @@
     "url": "https://orbio.so/",
     "description": null,
     "categories": [],
-    "tokens": 1408556361909,
-    "requests": 5939454,
+    "tokens": 1425917679095,
+    "requests": 6023042,
     "app_id": 4927060
    }
   ]
